@@ -12,8 +12,11 @@
 | fzf        | Go       | https://github.com/junegunn/fzf                    |
 | fzf        | Ruby     | https://github.com/junegunn/fzf                    |
 | gof        | Go       | https://github.com/mattn/gof                       |
+| heatseeker | Rust     | https://github.com/rschmitt/heatseeker             |
+| hf         | Go       | https://github.com/hugows/hf                       |
 | hmenu      | Haskell  | https://github.com/sulami/hmenu                    |
 | hstr       | C        | https://github.com/dvorka/hstr                     |
+| icepick    | Rust     | https://github.com/felipesere/icepick              |
 | iselect    | Python   | http://www.ossp.org/pkg/tool/iselect/              |
 | kcd        | C++      | http://kcd.sourceforge.net/                        |
 | ngp        | C        | https://github.com/jonathanklee/ngp                |
