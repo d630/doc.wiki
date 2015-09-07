@@ -1,4 +1,4 @@
-| Name       | Language | Link                                                   |
+| Name       | Language | Upstream URL                                           |
 |------------+----------+--------------------------------------------------------|
 | PathPicker | Python   | [[https://github.com/facebook/PathPicker]]             |
 | bosh       | C        | [[http://bosh.sourceforge.net/]]                       |
