@@ -1,9 +1,11 @@
-| Name            | Upstream URL                                  |
-|-----------------+-----------------------------------------------|
+| Name            | Upstream URL                                      |
+|-----------------+---------------------------------------------------|
 | lsw             | [[http://suckless.org/]]                          |
+| nowm            | [[https://github.com/patrickhaller/no-wm]]        |
 | obxprop         | [[http://git.openbox.org/]]                       |
 | sprop           | [[http://suckless.org/]]                          |
 | sres            | [[https://github.com/baskerville/sres]]           |
+| window          | [[http://www.jessies.org/~enh/software/x11/]]     |
 | wmctrl          | [[https://sites.google.com/site/tstyblo/wmctrl/]] |
 | wmname          | [[http://suckless.org/]]                          |
 | wmutils         | [[https://github.com/wmutils]]                    |
