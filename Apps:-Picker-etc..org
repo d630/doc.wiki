@@ -1,6 +1,6 @@
 | Name       | Language | Link                                               |
 |------------+----------+----------------------------------------------------|
-| PathPicker | Python   | https://github.com/facebook/PathPicker             |
+| PathPicker | Python   | [[https://github.com/facebook/PathPicker]]             |
 | bosh       | C        | http://bosh.sourceforge.net/                       |
 | canything  | C        | https://github.com/keiji0/canything                |
 | cdargs     | C++      | http://www.skamphausen.de/cgi-bin/ska/CDargs       |
