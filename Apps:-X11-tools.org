@@ -1,0 +1,17 @@
+| Name            | Upstream URL                                  |
+|-----------------+-----------------------------------------------|
+| lsw             | [[http://suckless.org/]]                          |
+| sprop           | [[http://suckless.org/]]                          |
+| sres            | [[https://github.com/baskerville/sres]]           |
+| wmctrl          | [[https://sites.google.com/site/tstyblo/wmctrl/]] |
+| wmname          | [[http://suckless.org/]]                          |
+| wmutils         | [[https://github.com/wmutils]]                    |
+| xdo             | [[https://github.com/baskerville/xdo]]            |
+| xdotool         | [[http://www.semicomplete.com/projects/xdotool/]] |
+| xlsw            | [[https://github.com/baskerville/xlsw]]           |
+| xorg-xlsclients | [[http://www.x.org/wiki/]]                        |
+| xorg-xprop      | [[http://www.x.org/wiki/]]                        |
+| xorg-xwininfo   | [[http://www.x.org/wiki/]]                        |
+| xtitle          | [[https://github.com/baskerville/xtitle]]         |
+| xwinfo          | [[https://github.com/baskerville/xwinfo]]         |
+| xwit            | [[https://packages.debian.org/unstable/x11/xwit]] |
