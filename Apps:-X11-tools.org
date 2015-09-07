@@ -1,6 +1,7 @@
 | Name            | Upstream URL                                  |
 |-----------------+-----------------------------------------------|
 | lsw             | [[http://suckless.org/]]                          |
+| obxprop         | [[http://git.openbox.org/]]                       |
 | sprop           | [[http://suckless.org/]]                          |
 | sres            | [[https://github.com/baskerville/sres]]           |
 | wmctrl          | [[https://sites.google.com/site/tstyblo/wmctrl/]] |
