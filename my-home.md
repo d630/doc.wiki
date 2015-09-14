@@ -30,12 +30,16 @@ XDG_VIDEOS_DIR="$HOME/local/share/videos"
 |   |   |-- applications
 |   |   |-- bash
 |   |   |-- cert
+|   |   |-- documents
 |   |   |-- desktop
 |   |   |-- fonts
 |   |   |-- icons
 |   |   |-- keyrings
+|   |   |-- music
+|   |   |-- pictures
 |   |   |-- sounds
 |   |   |-- templates
+|   |   |-- videos
 |   |   |-- themes
 |   |   |-- wallpapers
 |   |   `-- zsh
