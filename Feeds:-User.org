@@ -13,6 +13,7 @@
 |[[https://github.com/venam.atom]]|
 |[[https://github.com/vifon.atom]]|
 |[[https://github.com/wintervenom.atom]]|
+|[[https://github.com/xtaran.atom]]|
 |[[https://github.com/z3bratabs.atom]]|
 |[[https://github.com/zserge.atom]]|
 |[[https://github.com/zx2c4.atom]]|
