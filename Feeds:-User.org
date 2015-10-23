@@ -1,6 +1,7 @@
 |[[https://github.com/baskerville.atom]]|
 |[[https://github.com/chneukirchen.atom]]|
 |[[https://github.com/dcat.atom]]|
+|[[https://github.com/izabera.atom]]|
 |[[https://github.com/junegunn.atom]]|
 |[[https://github.com/jwiegley.atom]]|
 |[[https://github.com/lhunath.atom]]|
