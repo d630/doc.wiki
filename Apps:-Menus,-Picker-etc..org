@@ -24,6 +24,7 @@
 | peco       | Go       | [[https://github.com/peco/peco]]                       |
 | percol     | Python   | [[https://github.com/mooz/percol]]                     |
 | pick       | C        | [[https://github.com/thoughtbot/pick]]                 |
+| pmenu      | Python   | [[https://gitlab.com/sgtpep/pmenu]]                    |
 | rofi       | C        | [[https://davedavenport.github.io/rofi/]]              |
 | selecta    | Ruby     | [[https://github.com/garybernhardt/selecta]]           |
 | selector   | C        | [[http://fleuret.org/git/selector]]                    |
