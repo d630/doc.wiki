@@ -31,8 +31,9 @@
 | rofi        | C         | X11       | [[https://davedavenport.github.io/rofi/]]                              |
 | selecta     | Ruby      | TTY       | [[https://github.com/garybernhardt/selecta]]                           |
 | selector    | C         | TTY       | [[http://fleuret.org/git/selector]]                                    |
-| sentaku     | Shell     | TTY       | [[https://github.com/rcmdnk/sentaku]]                                  |
+| sentaku     | bash, zsh | TTY       | [[https://github.com/rcmdnk/sentaku]]                                  |
 | slmenu      | C         | TTY       | [[https://bitbucket.org/rafaelgg/slmenu]]                              |
 | tmenu       | C         | TTY       | [[https://github.com/dhamidi/tmenu]]                                   |
 | tpick       | C         | TTY       | [[https://github.com/smblott-github/tpick]]                            |
 | xib         | Python    | TTY       | [[https://github.com/vain/bin-pub/blob/master/xib]]                    |
+| zaw         | zsh       | TTY       | [[https://github.com/zsh-users/zaw]]                                   |
