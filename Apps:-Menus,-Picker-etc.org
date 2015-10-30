@@ -1,36 +1,38 @@
-| Name       | Language  | Upstream URL                                           |
-|------------+-----------+--------------------------------------------------------|
-| PathPicker | Python    | [[https://github.com/facebook/PathPicker]]             |
-| bosh       | C         | [[http://bosh.sourceforge.net/]]                       |
-| canything  | C         | [[https://github.com/keiji0/canything]]                |
-| cdargs     | C++       | [[http://www.skamphausen.de/cgi-bin/ska/CDargs]]       |
-| choose     | Python    | [[https://github.com/geier/choose]]                    |
-| choose     | Python    | [[https://github.com/vain/bin-pub/blob/master/choose]] |
-| dmenu      | C         | [[http://tools.suckless.org/dmenu/]]                   |
-| dmenu2     | C         | [[https://bitbucket.org/melek/dmenu2]]                 |
-| extendp    | C         | [[https://github.com/jkarni/extendp]]                  |
-| fzf        | Go        | [[https://github.com/junegunn/fzf]]                    |
-| fzf        | Ruby      | [[https://github.com/junegunn/fzf]]                    |
-| gof        | Go        | [[https://github.com/mattn/gof]]                       |
-| heatseeker | Rust      | [[https://github.com/rschmitt/heatseeker]]             |
-| hf         | Go        | [[https://github.com/hugows/hf]]                       |
-| hmenu      | Haskell   | [[https://github.com/sulami/hmenu]]                    |
-| hstr       | C         | [[https://github.com/dvorka/hstr]]                     |
-| icepick    | Rust      | [[https://github.com/felipesere/icepick]]              |
-| iselect    | Python    | [[http://www.ossp.org/pkg/tool/iselect/]]              |
-| kcd        | C++       | [[http://kcd.sourceforge.net/]]                        |
-| lighthouse | C, Python | [[https://github.com/emgram769/lighthouse]]            |
-| ngp        | C         | [[https://github.com/jonathanklee/ngp]]                |
-| pdmenu     | C         | [[http://joeyh.name/code/pdmenu/]]                     |
-| peco       | Go        | [[https://github.com/peco/peco]]                       |
-| percol     | Python    | [[https://github.com/mooz/percol]]                     |
-| pick       | C         | [[https://github.com/thoughtbot/pick]]                 |
-| pmenu      | Python    | [[https://gitlab.com/sgtpep/pmenu]]                    |
-| rofi       | C         | [[https://davedavenport.github.io/rofi/]]              |
-| selecta    | Ruby      | [[https://github.com/garybernhardt/selecta]]           |
-| selector   | C         | [[http://fleuret.org/git/selector]]                    |
-| sentaku    | Shell     | [[https://github.com/rcmdnk/sentaku]]                  |
-| slmenu     | C         | [[https://bitbucket.org/rafaelgg/slmenu]]              |
-| tmenu      | C         | [[https://github.com/dhamidi/tmenu]]                   |
-| tpick      | C         | [[https://github.com/smblott-github/tpick]]            |
-| xib        | Python    | [[https://github.com/vain/bin-pub/blob/master/xib]]    |
+| Name        | Language  | Interface | Upstream URL                                                       |
+|-------------+-----------+-----------+--------------------------------------------------------------------|
+| 9menu       | C         | X11       | [[https://packages.debian.org/search?keywords=9menu]]                  |
+| PathPicker  | Python    | TTY       | [[https://github.com/facebook/PathPicker]]                             |
+| bosh        | C         | TTY       | [[http://bosh.sourceforge.net/]]                                       |
+| canything   | C         | TTY       | [[https://github.com/keiji0/canything]]                                |
+| cdargs      | C++       | TTY       | [[http://www.skamphausen.de/cgi-bin/ska/CDargs]]                       |
+| choose      | Python    | TTY       | [[https://github.com/geier/choose]]                                    |
+| choose      | Python    | TTY       | [[https://github.com/vain/bin-pub/blob/master/choose]]                 |
+| dmenu       | C         | X11       | [[http://tools.suckless.org/dmenu/]]                                   |
+| dmenu2      | C         | X11       | [[https://bitbucket.org/melek/dmenu2]]                                 |
+| extendp     | C         | TTY       | [[https://github.com/jkarni/extendp]]                                  |
+| fzf         | Go        | TTY       | [[https://github.com/junegunn/fzf]]                                    |
+| fzf         | Ruby      | TTY       | [[https://github.com/junegunn/fzf]]                                    |
+| gof         | Go        | TTY       | [[https://github.com/mattn/gof]]                                       |
+| happyfinder | Go        | TTY       | [[https://github.com/hugows/hf]]                                       |
+| heatseeker  | Rust      | TTY       | [[https://github.com/rschmitt/heatseeker]]                             |
+| hmenu       | Haskell   | TTY       | [[https://github.com/sulami/hmenu]]                                    |
+| hstr        | C         | TTY       | [[https://github.com/dvorka/hstr]]                                     |
+| icepick     | Rust      | TTY       | [[https://github.com/felipesere/icepick]]                              |
+| iselect     | Python    | TTY       | [[http://www.ossp.org/pkg/tool/iselect/]]                              |
+| kcd         | C++       | TTY       | [[http://kcd.sourceforge.net/]]                                        |
+| lighthouse  | C, Python | X11       | [[https://github.com/emgram769/lighthouse]]                            |
+| ngp         | C         | TTY       | [[https://github.com/jonathanklee/ngp]]                                |
+| pdmenu      | C         | TTY       | [[http://joeyh.name/code/pdmenu/]]                                     |
+| peco        | Go        | TTY       | [[https://github.com/peco/peco]]                                       |
+| percol      | Python    | TTY       | [[https://github.com/mooz/percol]]                                     |
+| pick        | C         | TTY       | [[https://github.com/thoughtbot/pick]]                                 |
+| pmenu       | Python    | TTY       | [[https://gitlab.com/sgtpep/pmenu]]                                    |
+| ratmenu     | C         | X11       | [[https://packages.debian.org/search?searchon=names&keywords=ratmenu]] |
+| rofi        | C         | X11       | [[https://davedavenport.github.io/rofi/]]                              |
+| selecta     | Ruby      | TTY       | [[https://github.com/garybernhardt/selecta]]                           |
+| selector    | C         | TTY       | [[http://fleuret.org/git/selector]]                                    |
+| sentaku     | Shell     | TTY       | [[https://github.com/rcmdnk/sentaku]]                                  |
+| slmenu      | C         | TTY       | [[https://bitbucket.org/rafaelgg/slmenu]]                              |
+| tmenu       | C         | TTY       | [[https://github.com/dhamidi/tmenu]]                                   |
+| tpick       | C         | TTY       | [[https://github.com/smblott-github/tpick]]                            |
+| xib         | Python    | TTY       | [[https://github.com/vain/bin-pub/blob/master/xib]]                    |
