@@ -9,6 +9,7 @@
 | wmctrl          | [[https://sites.google.com/site/tstyblo/wmctrl/]] |
 | wmname          | [[http://suckless.org/]]                          |
 | wmutils         | [[https://github.com/wmutils]]                    |
+| x11fs           | [[https://github.com/sdhand/x11fs]]               |
 | xdo             | [[https://github.com/baskerville/xdo]]            |
 | xdotool         | [[http://www.semicomplete.com/projects/xdotool/]] |
 | xlsw            | [[https://github.com/baskerville/xlsw]]           |
