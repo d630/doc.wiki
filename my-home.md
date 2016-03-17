@@ -10,10 +10,14 @@ XDG_VIDEOS_DIR="$HOME/local/share/videos"
 ```
 
 ```
+# See: https://github.com/D630/bin/blob/master/make-home.sh
+
 # tree  -a -P "*" -n --noreport -L 20 --charset=ascii "$PWD"
 
 /home/user
+|-- .cabal
 |-- .config
+|-- .ghc
 |-- .local
 |-- go
 |-- local
@@ -30,8 +34,8 @@ XDG_VIDEOS_DIR="$HOME/local/share/videos"
 |   |   |-- applications
 |   |   |-- bash
 |   |   |-- cert
-|   |   |-- documents
 |   |   |-- desktop
+|   |   |-- documents
 |   |   |-- fonts
 |   |   |-- icons
 |   |   |-- keyrings
@@ -39,18 +43,11 @@ XDG_VIDEOS_DIR="$HOME/local/share/videos"
 |   |   |-- pictures
 |   |   |-- sounds
 |   |   |-- templates
-|   |   |-- videos
 |   |   |-- themes
+|   |   |-- videos
 |   |   |-- wallpapers
 |   |   `-- zsh
 |   |-- src
-|   |-- stow
-|   |   `-- xstow.ini
-|   |-- stow-pub
-|   |   |-- .git
-|   |   |-- bin
-|   |   |   `-- .git
-|   |   `-- xstow.ini
 |   `-- var
 |       |-- backups
 |       |-- cache
@@ -67,6 +64,13 @@ XDG_VIDEOS_DIR="$HOME/local/share/videos"
 |-- pkg
 |   `-- xstow.ini
 |-- src
-`-- tmp
-    `-- downloads
+|-- stow
+|   |-- .git
+|   |-- bin
+|   |   `-- .git
+|   `-- xstow.ini
+|-- tmp
+|   `-- downloads
+|-- win32
+`-- win64
 ```
