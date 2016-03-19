@@ -1,0 +1,34 @@
+| OS              | Debian GNU/Linux (testing stretch)    |
+| Machine         | x86_64                                |
+
+| Audio           | ncmpcpp                               |
+| Backup          | obnam                                 |
+| Browser         | chromium/elinks                       |
+| Chat            | weechat/pidgin                        |
+| Compositor      | noop                                  |
+| Display manager | (startx)                              |
+| Editor          | vim                                   |
+| Hotkeys         | sxhkd                                 |
+| Launcher        | dacti                                 |
+| Mail            | mutt/claws-mail                       |
+| Monitor         | htop                                  |
+| Multiplexer     | noop                                  |
+| Navigator       | vifm/spacefm                          |
+| News            | newsbeuter                            |
+| Notification    | dunst                                 |
+| PDF             | mupdf                                 |
+| Package manager | xstow                                 |
+| Pager           | less                                  |
+| Panel           | noop                                  |
+| Screen Locker   | i3lock                                |
+| Shell           | bash/dash                             |
+| Terminal        | st                                    |
+| Todo manager    | taskwarrior                           |
+| Torrent         | transmission                          |
+| Video           | mpv                                   |
+| WM/DE           | bspwm                                 |
+
+| Font            | noto/terminus                         |
+| GTK             | darklooks (hicolor)/adwaita (adwaita) |
+| Keyboard layout | us (alt-intl) + some german xmodmap   |
+| Theme           | solarized                             |
