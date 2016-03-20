@@ -1,34 +1,55 @@
-| OS              | Debian GNU/Linux (testing stretch)    |
-| Machine         | x86_64                                |
+| OS                        | Debian GNU/Linux (testing stretch)    |
+| Machine                   | x86_64                                |
 
-| Audio           | ncmpcpp                               |
-| Backup          | obnam                                 |
-| Browser         | chromium/elinks                       |
-| Chat            | weechat/pidgin                        |
-| Compositor      | noop                                  |
-| Display manager | (startx)                              |
-| Editor          | vim                                   |
-| Hotkeys         | sxhkd                                 |
-| Launcher        | dacti                                 |
-| Mail            | mutt/claws-mail                       |
-| Monitor         | htop                                  |
-| Multiplexer     | noop                                  |
-| Navigator       | vifm/spacefm                          |
-| News            | newsbeuter                            |
-| Notification    | dunst                                 |
-| PDF             | mupdf                                 |
-| Package manager | xstow                                 |
-| Pager           | less                                  |
-| Panel           | noop                                  |
-| Screen Locker   | i3lock                                |
-| Shell           | bash/dash                             |
-| Terminal        | st                                    |
-| Todo manager    | taskwarrior                           |
-| Torrent         | transmission                          |
-| Video           | mpv                                   |
-| WM/DE           | bspwm                                 |
+| Application Launcher      | dacti                                 |
+| Audio                     | ncmpcpp                               |
+| Backup                    | rsync/obnam                           |
+| BibTex                    | jabref                                |
+| Biblio. reference manager | zotero                                |
+| BitTorrent                | transmission                          |
+| Browser                   | chromium/elinks                       |
+| Calculator                | calc.sh/xcalc                         |
+| Clipboard manager         | clipbuffer.sh                         |
+| Compositor                | noop                                  |
+| Display manager           | (startx)                              |
+| Dock                      | noop                                  |
+| Editor                    | (g)vim                                |
+| File Manager              | vifm/spacefm                          |
+| File Navigator            | bash/blscd/fzf-fs                     |
+| Hotkeys                   | sxhkd                                 |
+| IRC, XMPP etc.            | bitlbee/weechat/pidgin                |
+| Image                     | sxiv/fbi/gimp/inkscape                |
+| Keyboard layout switcher  | xkblayout-state                       |
+| Logout dialogue           | noop                                  |
+| Mail                      | mutt/claws-mail                       |
+| Multiplexer               | noop                                  |
+| Network Manager           | cwm.sh                                |
+| News                      | newsbeuter/podbeuter/urldiff          |
+| Notification              | dunst                                 |
+| Office suite              | libreoffice                           |
+| PDF                       | mupdf/pdfxviewer                      |
+| Package manager           | xstow                                 |
+| Pager                     | less                                  |
+| Panel                     | noop                                  |
+| Password manager          | pass                                  |
+| Pastebin                  | noop                                  |
+| Screen Locker             | i3lock                                |
+| Shell                     | bash/dash                             |
+| System Monitoring         | htop                                  |
+| Taskbar                   | noop                                  |
+| TeX                       | latex                                 |
+| Terminal                  | st                                    |
+| Todo manager              | taskwarrior                           |
+| Video                     | mpv                                   |
+| Video Downloader          | youtube-dl                            |
+| VoIP                      | noop                                  |
+| Volume manager            | alsamixer/volume.sh                   |
+| WM/DE                     | bspwm                                 |
+| Wallpaper setter          | feh                                   |
 
-| Font            | noto/terminus                         |
-| GTK             | darklooks (hicolor)/adwaita (adwaita) |
-| Keyboard layout | us (alt-intl) + some german xmodmap   |
-| Theme           | solarized                             |
+| Bootsplash                | noop                                  |
+| Font                      | noto/terminus                         |
+| GTK                       | darklooks (hicolor)/adwaita (adwaita) |
+| Keyboard layout           | us (alt-intl) + some german xmodmaps  |
+| Markup language           | markdown/pandoc                       |
+| Theme                     | solarized                             |
