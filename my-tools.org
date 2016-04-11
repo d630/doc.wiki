@@ -27,7 +27,7 @@
 | News                      | newsbeuter/podbeuter/urldiff          |
 | Notification              | dunst                                 |
 | Office suite              | libreoffice                           |
-| PDF                       | mupdf/pdfxviewer                      |
+| PDF                       | mupdf/qpdfview                        |
 | Package manager           | xstow                                 |
 | Pager                     | less                                  |
 | Panel                     | noop                                  |
@@ -49,7 +49,7 @@
 
 | Bootsplash                | noop                                  |
 | Font                      | noto/terminus                         |
-| GTK                       | darklooks (hicolor)/adwaita (adwaita) |
+| GTK                       | arch-dark (hicolor)/adwaita (hicolor) |
 | Keyboard layout           | us (alt-intl) + some german xmodmaps  |
 | Markup language           | markdown/pandoc                       |
 | Theme                     | solarized                             |
