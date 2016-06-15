@@ -1,7 +1,6 @@
 Welcome to the doc wiki!
 
-- [[Apps: Menus, Picker etc]]
-- [[Apps: X11 tools]]
+- [[Apps]]
 - [[Feeds: User]]
 - [[my home]]
 - [[my tools]]
