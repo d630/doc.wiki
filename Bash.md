@@ -233,7 +233,7 @@ echo >> word;
     * `!` (logical negation);
     * `(` and `)` (grouping)
 
-#### Variable assignments
+##### Variable assignments
 
 * Don't use spaces before/after the round brackets in individual or compound assignments of one-dimensional indexed and associative array variables.
 
@@ -243,7 +243,7 @@ array=(x y z);
 assoc=([x]=X [y]=Y [Z]=Z);
 ```
 
-#### Syntactic sugar and salt
+##### Syntactic sugar and salt
 
 * Bash appends the `;` after commands/statements (for exceptions see above).
 
@@ -271,7 +271,7 @@ function foo ()
 };
 ```
 
-#### Things you can't describe
+##### Things you can't describe
 
 * How to use the ignore character `#` in comments.
 
