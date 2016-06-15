@@ -1,7 +1,7 @@
 Welcome to the doc wiki!
 
 - [[Apps]]
-- [[Feeds: User]]
+- [[Feeds]]
 - [[my]]
 - [[Shell: Code layout]]
 
