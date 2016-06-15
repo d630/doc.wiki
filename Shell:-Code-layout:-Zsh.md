@@ -194,7 +194,7 @@ __func () {
 
 ##### Redirection
 
-* In all redirection operations, except in the forms `[n]<&word`, `[n]>&word`, `[n]<&digit-` and `[n]>&digit-`, around the redirection operator with one space.
+* In all redirection operations, except except here documents and the forms `[n]<&word`, `[n]>&word`, `[n]<&digit-` and `[n]>&digit-`, surround the redirection operator with one space.
 
 ```sh
 cat < word;
