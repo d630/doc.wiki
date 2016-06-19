@@ -33,12 +33,12 @@ echo 'foo' 'bar'
 foo | bar | FOO | BAR;
 
 foo | {
-    bar
-} | FOO | BAR;
+        bar
+} | FOO | BAR
 
 foo | (
-    bar
-) | FOO | BAR;
+        bar
+) | FOO | BAR
 ```
 
 * Separate the reserved word `!` (logical negation operator; aka Bang) in `pipelines` with spaces.
@@ -74,7 +74,7 @@ foo | bar
 
 ### Compound commands
 
-* Write the round braces in the subshell compound command and the reserved words Lbrace and Rbrace in the brace group command not on the same line as their `list`.
+* Write the round braces in the subshell compound command and the reserved words Lbrace and Rbrace in the brace group command not on the same line as their `compound-list`.
 
 ```sh
 # [{(]
@@ -125,7 +125,7 @@ do
 done
 ```
 
-* Write the C-like for-clause as the normal for-clause, but put the do-group on the end of the first line (no semicolon).
+* Write the C-like for-clause as the normal for-clause, but start the do-group on the end of the first line (no semicolon).
 
 ```sh
 # for exprlist do_group
@@ -135,7 +135,7 @@ for ((i=0; i < 9; i++)) do
 done
 ```
 
-* In a case-clause, indent the pattern list and put it in parenthesis; use spaces around the pattern separator `|`. Begin `compound-list` on the line of the pattern list and indent a second `list` on the next line. Terminate the clause-item with `;;`, `;&` or `;;&` on the last line of `list`, separated with a space.
+* In a case-clause, indent the pattern list and put it in parentheses; use spaces around the pattern separator `|`. Begin `compound-list` on the line of the pattern list and indent a second `list` on the next line. Terminate the clause-item with `;;`, `;&` or `;;&` on the last line of `compound-list`, separated with a space.
 
 ```sh
 # case WORD in
@@ -318,19 +318,20 @@ echo $((
             + 1
 
             # comment
-    ));
+    ))
 
-array[       0]=foo;
+array[       0]=foo
 
 for ((   	i=0 ; i < 10          ; i++))
 do
-    if (( i %           2          ==      0 )); then
-        echo foo "$i";
-    else
-        echo fooElse "$i";
-        echo bar "$i";
-    fi;
-done;
+        if (( i %           2          ==      0 ))
+        then
+                echo foo "$i"
+        else
+                echo fooElse "$i"
+                echo bar "$i"
+        fi
+done
 ```
 
 ## Discussion
