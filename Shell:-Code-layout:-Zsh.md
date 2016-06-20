@@ -186,7 +186,7 @@ else
         fi
 fi
 
-# [ while | until ]
+# [ while | until ]; compound-list
 # do_group
 
 while read -r

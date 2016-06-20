@@ -208,7 +208,7 @@ else
     fi;
 fi;
 
-# [ while | until ]; do_group;
+# [ while | until ]; compound-list; do_group;
 
 while read -r; do
     echo "$REPLY";
