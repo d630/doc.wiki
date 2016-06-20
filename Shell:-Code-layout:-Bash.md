@@ -291,6 +291,10 @@ assoc_array=([0]=1 [1]=2 [2]=3 [3]=4 [4]=5 [5]=6 [6]=7 [7]=8 [8]=9 [9]=10);
 
 * `elif` is translated into `if-else`
 
+* `[[ foo ]]` becomes `[[ -n foo ]]`
+
+* `[[ ! foo ]]` becomes `[[ ! -n foo ]]`
+
 * `function func` becomes `function func ()`
 
 * If you define a function with explicit redirection and without group command, Bash will rewrite it like this:
