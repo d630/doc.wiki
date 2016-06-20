@@ -30,7 +30,7 @@ echo 'bar'
 
 echo 'foo' 'bar'
 
-foo | bar | FOO | BAR;
+foo | bar | FOO | BAR
 
 foo | {
         bar

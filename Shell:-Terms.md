@@ -46,10 +46,10 @@ Since an `AND-OR list` (or `sublist`) is a single pipeline or a sequence of two 
 
 In detail, you can use the following terms:
 
-* `asynchronous-list`: a pipeline, that is terminated by the control operator `&`
-* `sequential-list`: a pipeline, that is separated by `;`
-* `and-list`: a pipeline, that is separated by `&&`
-* `or-list`: a pipeline, that is separated by `||`
+* `asynchronous-list`: a list, that is terminated by the control operator `&`
+* `sequential-list`: a list, that is separated by `;`
+* `and-list`: a list, that is separated by `&&`
+* `or-list`: a list, that is separated by `||`
 
 ## Commands
 
