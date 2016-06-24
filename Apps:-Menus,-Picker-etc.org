@@ -33,6 +33,7 @@
 | selector    | C         | TTY       | [[http://fleuret.org/git/selector]]                                    |
 | sentaku     | bash, zsh | TTY       | [[https://github.com/rcmdnk/sentaku]]                                  |
 | slmenu      | C         | TTY       | [[https://bitbucket.org/rafaelgg/slmenu]]                              |
+| thingmenu   | C         | X11       | [[http://git.r-36.net/thingmenu]]                                      |
 | tmenu       | C         | TTY       | [[https://github.com/dhamidi/tmenu]]                                   |
 | tpick       | C         | TTY       | [[https://github.com/smblott-github/tpick]]                            |
 | xib         | Python    | TTY       | [[https://github.com/vain/bin-pub/blob/master/xib]]                    |
