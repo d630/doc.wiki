@@ -292,7 +292,7 @@ foo () {
 
 * How to use empty lines for separating code blocks.
 
-* Command and process substitutions, which are both executed in subshells, will be written as given. Of course, `command` must be written/formatted like normal code, but you can't describe, how to use their outer expression parts/symbols.
+* Command and process substitutions, which are both executed in subshells, will be written as given (no recursive parsing). Of course, `command` must be written/formatted like normal code, but you can't describe, how to use their outer expression parts/symbols.
 
 ```sh
 echo $(

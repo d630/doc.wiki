@@ -1,5 +1,7 @@
 | Name            | Upstream URL                                      |
 |-----------------+---------------------------------------------------|
+| grabc           | [[http://www.muquit.com/muquit/software/grabc/grabc.html]] |
+| keynav          | [[http://www.semicomplete.com/projects/keynav/]]  |
 | lsw             | [[http://suckless.org/]]                          |
 | nowm            | [[https://github.com/patrickhaller/no-wm]]        |
 | obxprop         | [[http://git.openbox.org/]]                       |
@@ -10,6 +12,7 @@
 | wmname          | [[http://suckless.org/]]                          |
 | wmutils         | [[https://github.com/wmutils]]                    |
 | x11fs           | [[https://github.com/sdhand/x11fs]]               |
+| xclip           | [[https://github.com/astrand/xclip]]              |
 | xdo             | [[https://github.com/baskerville/xdo]]            |
 | xdotool         | [[http://www.semicomplete.com/projects/xdotool/]] |
 | xlsw            | [[https://github.com/baskerville/xlsw]]           |
@@ -19,3 +22,4 @@
 | xtitle          | [[https://github.com/baskerville/xtitle]]         |
 | xwinfo          | [[https://github.com/baskerville/xwinfo]]         |
 | xwit            | [[https://packages.debian.org/unstable/x11/xwit]] |
+| xzoom           | [[http://git.r-36.net/xzoom/]]                    |
