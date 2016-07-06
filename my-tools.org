@@ -8,8 +8,8 @@
 | Biblio. reference manager | zotero                                |
 | BitTorrent                | transmission                          |
 | Browser                   | chromium/elinks                       |
-| Calculator                | calc.sh/xcalc                         |
-| Clipboard manager         | clipbuffer.sh                         |
+| Calculator                | mcalc/xcalc                           |
+| Clipboard manager         | clipbuffer                            |
 | Compositor                | noop                                  |
 | Display manager           | (startx)                              |
 | Dock                      | noop                                  |
@@ -21,9 +21,9 @@
 | Image                     | sxiv/fbi/gimp/inkscape                |
 | Keyboard layout switcher  | xkblayout-state                       |
 | Logout dialogue           | noop                                  |
-| Mail                      | mutt/claws-mail                       |
+| Mail                      | mutt/dovecot/exim/isync/msmtp/mpop    |
 | Multiplexer               | noop                                  |
-| Network Manager           | cwm.sh                                |
+| Network Manager           | iface                                 |
 | News                      | newsbeuter/podbeuter/urldiff          |
 | Notification              | dunst                                 |
 | Office suite              | libreoffice                           |
@@ -43,7 +43,7 @@
 | Video                     | mpv                                   |
 | Video Downloader          | youtube-dl                            |
 | VoIP                      | noop                                  |
-| Volume manager            | alsamixer/volume.sh                   |
+| Volume manager            | alsamixer/volume                      |
 | WM/DE                     | bspwm                                 |
 | Wallpaper setter          | feh                                   |
 
