@@ -21,7 +21,7 @@
 | Image                     | sxiv/fbi/gimp/inkscape                |
 | Keyboard layout switcher  | xkblayout-state                       |
 | Logout dialogue           | noop                                  |
-| Mail                      | dovecot/exim/isync/msmtp/mpop/mutt/imapfilter    |
+| Mail                      | dovecot/exim/imapfilter/mpop/msmtp/mutt    |
 | Multiplexer               | noop                                  |
 | Network Manager           | iface                                 |
 | News                      | newsbeuter/podbeuter/urldiff          |
