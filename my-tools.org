@@ -1,5 +1,6 @@
 | OS                        | Debian GNU/Linux (testing stretch)    |
 | Machine                   | x86_64                                |
+| Init                      | systemd                               |
 
 | Application Launcher      | dacti                                 |
 | Audio                     | ncmpcpp                               |
@@ -8,18 +9,18 @@
 | Biblio. reference manager | zotero                                |
 | BitTorrent                | transmission                          |
 | Browser                   | chromium/elinks                       |
-| Calculator                | mcalc/xcalc                           |
+| Calculator                | bc/xcalc                              |
 | Clipboard manager         | clipbuffer                            |
 | Compositor                | noop                                  |
 | Display manager           | (startx)                              |
 | Dock                      | noop                                  |
 | Editor                    | (g)vim                                |
 | File Manager              | vifm/spacefm                          |
-| File Navigator            | bash/blscd/fzf-fs                     |
+| File Navigator            | bash                                  |
 | Hotkeys                   | sxhkd                                 |
 | IRC, XMPP etc.            | bitlbee/weechat/pidgin                |
 | Image                     | sxiv/fbi/gimp/inkscape                |
-| Keyboard layout switcher  | xkblayout-state                       |
+| Keyboard layout switcher  | noop                                  |
 | Logout dialogue           | noop                                  |
 | Mail                      | dovecot/exim/imapfilter/mpop/msmtp/mutt    |
 | Multiplexer               | noop                                  |
@@ -28,7 +29,7 @@
 | Notification              | dunst                                 |
 | Office suite              | libreoffice                           |
 | PDF                       | mupdf/qpdfview                        |
-| Package manager           | xstow                                 |
+| Package manager           | apt/xstow                             |
 | Pager                     | less                                  |
 | Panel                     | noop                                  |
 | Password manager          | pass                                  |
