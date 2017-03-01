@@ -1,2 +1,1 @@
-- [[my home]]
 - [[my tools]]
