@@ -309,6 +309,35 @@ function foo ()
 };
 ```
 
+* for and cfor clauses with alternate body will be rewritten:
+
+```sh
+# cfor
+
+for ((1; 1; 1)) {
+    echo $i
+}
+
+
+for ((1 ; 1; 1))
+do
+    echo $i;
+done
+
+# for
+
+for i in "$@"; {
+    echo $i
+}
+
+for i in "$@";
+do
+    echo $i;
+done
+```
+
+* `for ((;;))` becomes `for ((1; 1; 1))`
+
 ### Things you can't describe
 
 * How to use the ignore character `#` in comments.
