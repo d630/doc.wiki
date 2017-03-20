@@ -338,6 +338,24 @@ done
 
 * `for ((;;))` becomes `for ((1; 1; 1))`
 
+* case clauses are rewritten:
+
+```sh
+case foo in
+('') :;;
+(*) :;
+esac
+
+case foo in
+    '')
+        :
+    ;;
+    *)
+        :
+    ;;
+esac
+```
+
 ### Things you can't describe
 
 * How to use the ignore character `#` in comments.
