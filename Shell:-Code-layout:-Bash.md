@@ -283,11 +283,34 @@ assoc_array=([0]=1 [1]=2 [2]=3 [3]=4 [4]=5 [5]=6 [6]=7 [7]=8 [8]=9 [9]=10);
 
 * `foo |& bar;` becomes `foo 2>&1 | bar;`
 
+* Redirections will be put at the end: `>/dev/null 2>&1 echo;` becomes `echo
+  >/dev/null 2>&1;`
+
 * `echo >& /dev/null;` becomes `echo &> /dev/null;`
+
+* `echo 1>& /dev/null;` becomes `echo &> /dev/null;`
 
 * `echo 1> /dev/null;` becomes `echo > /dev/null;`
 
-* `cat 0<&3;` becomes `cat <&3;`
+* `echo 1>> /dev/null;` becomes `echo >> /dev/null;`
+
+* `echo >&3;` becomes `echo 1>&3;`
+
+* `echo 1<> /dev/null;` becomes `echo <> /dev/null;`
+
+* `echo 0< /dev/null;` becomes `echo < /dev/null;`
+
+* `cat <&3;` becomes `cat 0<&3;`
+
+* `exec 3<&-;` becomes `exec 3>&-;`
+
+* `exec <&-;` becomes `exec 0>&-;`
+
+* `exec >&-;` becomes `exec 1>&-;`
+
+* `cat << IN` becomes `cat <<IN`
+
+* `cat <<- IN` becomes `cat <<-IN`
 
 * `elif` is translated into `if-else`
 
