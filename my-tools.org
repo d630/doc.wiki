@@ -1,10 +1,10 @@
-| OS                        | Debian GNU/Linux (testing stretch)    |
+| OS                        | Debian GNU/Linux (buster/sid)         |
 | Machine                   | x86_64                                |
 | Init                      | systemd                               |
 
 | Application Launcher      | dacti                                 |
-| Audio                     | ncmpcpp                               |
-| Backup                    | rsync/obnam                           |
+| Audio                     | mpd + mpc/ncmpcpp; mpv                |
+| Backup                    | rsync/borg                            |
 | BibTex                    | jabref                                |
 | Biblio. reference manager | zotero                                |
 | BitTorrent                | transmission                          |
@@ -24,7 +24,7 @@
 | Logout dialogue           | noop                                  |
 | Mail                      | dovecot/exim/imapfilter/mpop/msmtp/mutt    |
 | Multiplexer               | noop                                  |
-| Network Manager           | iface                                 |
+| Network Manager           | network-device                        |
 | News                      | newsbeuter/podbeuter/urldiff          |
 | Notification              | dunst                                 |
 | Office suite              | libreoffice                           |

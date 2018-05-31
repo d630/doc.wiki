@@ -25,7 +25,7 @@
 | pdmenu      | C         | TTY       | [[http://joeyh.name/code/pdmenu/]]                                     |
 | peco        | Go        | TTY       | [[https://github.com/peco/peco]]                                       |
 | percol      | Python    | TTY       | [[https://github.com/mooz/percol]]                                     |
-| pick        | C         | TTY       | [[https://github.com/calleerlandsson/pick]]                                 |
+| pick        | C         | TTY       | [[https://github.com/calleerlandsson/pick]]                            |
 | pmenu       | Python    | TTY       | [[https://gitlab.com/sgtpep/pmenu]]                                    |
 | ratmenu     | C         | X11       | [[https://packages.debian.org/search?searchon=names&keywords=ratmenu]] |
 | rofi        | C         | X11       | [[https://davedavenport.github.io/rofi/]]                              |
@@ -36,6 +36,7 @@
 | thingmenu   | C         | X11       | [[http://git.r-36.net/thingmenu]]                                      |
 | tmenu       | C         | TTY       | [[https://github.com/dhamidi/tmenu]]                                   |
 | tpick       | C         | TTY       | [[https://github.com/smblott-github/tpick]]                            |
+| vmnenu      | C         | ?         | [[https://github.com/chneukirchen/vmenu]]                              |
 | xib         | Python    | TTY       | [[https://github.com/vain/bin-pub/blob/master/xib]]                    |
 | yank        | C         | TTY       | [[https://github.com/mptre/yank]]                                      |
 | zaw         | zsh       | TTY       | [[https://github.com/zsh-users/zaw]]                                   |

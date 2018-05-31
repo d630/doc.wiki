@@ -283,8 +283,7 @@ assoc_array=([0]=1 [1]=2 [2]=3 [3]=4 [4]=5 [5]=6 [6]=7 [7]=8 [8]=9 [9]=10);
 
 * `foo |& bar;` becomes `foo 2>&1 | bar;`
 
-* Redirections will be put at the end: `>/dev/null 2>&1 echo;` becomes `echo
-  >/dev/null 2>&1;`
+* Redirections will be put at the end: `>/dev/null 2>&1 echo;` becomes `echo >/dev/null 2>&1;`
 
 * `echo >& /dev/null;` becomes `echo &> /dev/null;`
 
