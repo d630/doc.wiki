@@ -1,0 +1,42 @@
+| Name            | Upstream URL                                      | Written in |
+|-----------------+---------------------------------------------------+------------|
+| assert.sh]] | [[https://github.com/lehmannro/assert.sh]] | Bash |
+| atf]] | [[https://github.com/jmmv/atf/tree/master/atf-sh]] | POSIX shell/ C/ C++ |
+| bash-spec]] | [[https://github.com/neopragma/bash-spec]] | Bash |
+| bash_test_tools]] | [[https://github.com/thorsteinssonh/bash_test_tools |
+| bash_unit]] | [[https://github.com/pgrange/bash_unit]] | Bash |
+| bats-core]] | [[https://github.com/bats-core/bats-core]] | Bash |
+| bats]] | [[https://github.com/sstephenson/bats]] | Bash |
+| bunit]] | [[https://github.com/rafritts/bunit]] | Bash |
+| chefspec]] | [[https://semaphoreci.com/community/tutorials/unit-tests-for-chef-cookbooks-with-chefspec]] | Ruby |
+| cmdtest]] | [[http://git.liw.fi/cmdtest/]] | Python |
+| cram]] | [[https://github.com/brodie/cram]] | Python |
+| filterunit]] | [[http://www.merten-home.de/FreeSoftware/filterunit/]] | Perl |
+| fischtape]] | [[https://github.com/jorgebucaran/fish-tape |
+| jshu]] | [[https://sourceforge.net/projects/jshu]] | POSIX shell |
+| korn-spec]] | [[https://github.com/neopragma/korn-spec |
+| ltp]] | [[https://github.com/linux-test-project/ltp/tree/master/testcases/lib]] | POSIX |
+| pester]] | [[https://github.com/pester/pester |
+| rnt]] | [[https://github.com/roman-neuhauser/rnt]] | POSIX shell |
+| roundup]] | [[https://github.com/bmizerany/roundup]] | POSIX shell |
+| rspec-puppet]] | [[https://puppet.com/blog/unit-testing-rspec-puppet-for-beginners]] | Ruby |
+| shall]] | [[https://github.com/mklement0/shall |
+| sharness]] | [[https://github.com/chriscool/sharness]] | POSIX shell |
+| shove]] | [[https://github.com/progrhyme/shove]] | POSIX shell |
+| shpec]] | [[https://github.com/rylnd/shpec]] | POSIX shell |
+| shunit2]] | [[https://github.com/kward/shunit2]] | POSIX shell |
+| shunit]] | [[http://shunit.sourceforge.net/]] | POSIX shell |
+| shunt]] | [[https://github.com/odb/shunt]] | Bash/ POSIX shell |
+| stub.sh]] | [[https://github.com/jimeh/stub.sh |
+| test-lib.sh]] | [[https://github.com/git/git/tree/master/t]] | POSIX shell |
+| testlib.sh]] | [[https://gist.github.com/rtomayko/3877539]] | POSIX shell |
+| tf]] | [[https://github.com/rvm/tf]] | Ruby |
+| ts]] | [[https://github.com/thinkerbot/ts]] | POSIX shell |
+| urchin]] | [[https://thomaslevine.com/scm/urchin/home]] | POSIX shell |
+| zunit]] | [[https://zunit.xyz/ |
+| |[[https://github.com/beakerlib/beakerlib/]] |  |
+| |[[https://github.com/melezhik/outthentic]] |  |
+| |[[https://github.com/pahaz/bashtest]] |  |
+| |[[https://github.com/simonmichael/shelltestrunner]] |  |
+| |[[https://github.com/spbnick/epoxy]] |  |
+| |[[https://github.com/ingydotnet/test-more-bash]] |  |
