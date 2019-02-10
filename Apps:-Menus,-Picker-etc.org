@@ -1,5 +1,5 @@
-| Name        | Language  | Interface | Upstream URL                                                       |
-|-------------+-----------+-----------+--------------------------------------------------------------------|
+| Name        | Language  | Interface | Upstream URL                                                           |
+|-------------+-----------+-----------+------------------------------------------------------------------------|
 | 9menu       | C         | X11       | [[https://packages.debian.org/search?keywords=9menu]]                  |
 | PathPicker  | Python    | TTY       | [[https://github.com/facebook/PathPicker]]                             |
 | bosh        | C         | TTY       | [[http://bosh.sourceforge.net/]]                                       |
@@ -33,6 +33,7 @@
 | selector    | C         | TTY       | [[http://fleuret.org/git/selector]]                                    |
 | sentaku     | bash, zsh | TTY       | [[https://github.com/rcmdnk/sentaku]]                                  |
 | slmenu      | C         | TTY       | [[https://bitbucket.org/rafaelgg/slmenu]]                              |
+| smenu       | C         | TTY       | [[https://github.com/p-gen/smenu]]                                     |
 | thingmenu   | C         | X11       | [[http://git.r-36.net/thingmenu]]                                      |
 | tmenu       | C         | TTY       | [[https://github.com/dhamidi/tmenu]]                                   |
 | tpick       | C         | TTY       | [[https://github.com/smblott-github/tpick]]                            |
