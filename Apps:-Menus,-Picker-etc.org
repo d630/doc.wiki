@@ -2,6 +2,7 @@
 |-------------+-----------+-----------+------------------------------------------------------------------------|
 | 9menu       | C         | X11       | [[https://packages.debian.org/search?keywords=9menu]]                  |
 | PathPicker  | Python    | TTY       | [[https://github.com/facebook/PathPicker]]                             |
+| bemenu      | C         | TTY       | [[https://github.com/Cloudef/bemenu]]                                  |
 | bosh        | C         | TTY       | [[http://bosh.sourceforge.net/]]                                       |
 | canything   | C         | TTY       | [[https://github.com/keiji0/canything]]                                |
 | cdargs      | C++       | TTY       | [[http://www.skamphausen.de/cgi-bin/ska/CDargs]]                       |
