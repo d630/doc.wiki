@@ -1,5 +1,5 @@
-| OS                        | Debian GNU/Linux (buster/sid)         |
-| Machine                   | x86_64                                |
+| OS                        | Debian GNU/Linux (bullseye/sid)       |
+| Architecture              | x86-64                                |
 | Init                      | systemd                               |
 
 | Application Launcher      | dacti                                 |
@@ -22,10 +22,10 @@
 | Image                     | sxiv/fbi/gimp/inkscape                |
 | Keyboard layout switcher  | noop                                  |
 | Logout dialogue           | noop                                  |
-| Mail                      | dovecot/exim/imapfilter/mpop/msmtp/mutt    |
+| Mail                      | dovecot/exim/imapfilter/mbsync|mpop/msmtp/mutt    |
 | Multiplexer               | noop                                  |
 | Network Manager           | network-device                        |
-| News                      | newsbeuter/podbeuter/urldiff          |
+| News                      | newsboat/podboat                  |
 | Notification              | dunst                                 |
 | Office suite              | libreoffice                           |
 | PDF                       | mupdf/qpdfview                        |
