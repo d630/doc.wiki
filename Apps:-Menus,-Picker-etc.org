@@ -18,8 +18,10 @@
 | heatseeker  | Rust      | TTY       | [[https://github.com/rschmitt/heatseeker]]                             |
 | hmenu       | Haskell   | TTY       | [[https://github.com/sulami/hmenu]]                                    |
 | hstr        | C         | TTY       | [[https://github.com/dvorka/hstr]]                                     |
+| i3-dmenu-desktop | Perl | X11 | [[https://build.i3wm.org/docs/i3-dmenu-desktop.html]] |
 | icepick     | Rust      | TTY       | [[https://github.com/felipesere/icepick]]                              |
 | iselect     | Python    | TTY       | [[http://www.ossp.org/pkg/tool/iselect/]]                              |
+| j4-dmenu-desktop | C++ | X11 | [[https://github.com/enkore/j4-dmenu-desktop]] |
 | kcd         | C++       | TTY       | [[http://kcd.sourceforge.net/]]                                        |
 | lighthouse  | C, Python | X11       | [[https://github.com/emgram769/lighthouse]]                            |
 | ngp         | C         | TTY       | [[https://github.com/jonathanklee/ngp]]                                |
