@@ -22,7 +22,7 @@
 | Image                     | sxiv/fbi/gimp/inkscape                |
 | Keyboard layout switcher  | noop                                  |
 | Logout dialogue           | noop                                  |
-| Mail                      | dovecot/exim/imapfilter/mbsync|mpop/msmtp/mutt    |
+| Mail                      | dovecot/exim/imapfilter/mbsync/mpop/msmtp/mutt    |
 | Multiplexer               | noop                                  |
 | Network Manager           | network-device                        |
 | News                      | newsboat/podboat                  |
